@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVerse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>CineVerse</h1>
+    <nav>
+      <a href="login.html">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="filtros">
+      <input type="text" id="busquedaTitulo" placeholder="Buscar por título">
+      <select id="filtroGenero">
+        <option value="">Todos los géneros</option>
+      </select>
+      <button onclick="cargarPeliculas()">Buscar</button>
+    </section>
+
+    <section id="contenedorPeliculas" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    iniciarInicio();
+  </script>
+</body>
+</html>

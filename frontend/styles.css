@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #141414;
+  color: #ffffff;
+}
+
+header {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(20,20,20,0.95));
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #e50914;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+header a:hover {
+  color: #e50914;
+}
+
+.contenedor {
+  width: 92%;
+  margin: 30px auto;
+}
+
+.filtros {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+input,
+select,
+button,
+textarea {
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+textarea {
+  background: #2b2b2b;
+  color: white;
+  border: 1px solid #3a3a3a;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #b3b3b3;
+}
+
+button {
+  background: #e50914;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #b20710;
+  transform: scale(1.03);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #1f1f1f;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+  background: #2a2a2a;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card-content h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.card-content p {
+  margin: 8px 0;
+  color: #d1d1d1;
+  line-height: 1.4;
+}
+
+.card-content a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #e50914;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card-content a:hover {
+  text-decoration: underline;
+}
+
+.formulario-box {
+  max-width: 750px;
+  margin: 20px auto 40px auto;
+  background: #1f1f1f;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+}
+
+.formulario-box h2 {
+  margin-top: 0;
+  color: #e50914;
+}
+
+.formulario-box form {
+  display: grid;
+  gap: 14px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#mensajeLogin,
+#mensajeAdmin {
+  margin-top: 14px;
+  color: #f5c518;
+  font-weight: 600;
+}
